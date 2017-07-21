@@ -25,6 +25,7 @@ To register in DataCabinet:
 
 ## **Log in**
 When you log in DataCabinet and have an open session on other device, you can forcefully disconnect from that hard drive be selecting the Force Detach Hard Drive check box.
+If you do not remember having an open session on other device, the application will remind you . When this button is green - no other hard drives are connected.
 
 
 ## **Create project**
@@ -67,5 +68,5 @@ When you finish writing code in the created file or just want to check current p
 DataCabinet provides you with the space on the NFS share (2GB) and allows you to synchronize your Google Drive and Dropbox storages with it.
 
 You have two directories in DataCabinet:
-- /mnt/nfs/&lt;your email&gt; – directory where you can configure access to your file and projects using Unix file permissions
-- /mnt/ebs/&lt;your email&gt; – directory where all users have access to all projects and files
+-/mnt/nfs/&lt;your email&gt; directory] - your personal directory where you configure access rights to the projects and files using Unix file permissions.
+-/mnt/ebs/&lt;your email&gt; directory] - general directory where all users have access to projects and files.
