@@ -62,4 +62,6 @@ When you finish writing code in the created file or just want to check current p
 
 DataCabinet provides you with the space on the NFS share (2GB) and allows you to synchronize your Google Drive and Dropbox storages with it.
 
-All your files and code is saved in the /mnt/nfs/&lt;your email&gt; directory]  can be accessed by other DataCabinet users. To protect your content, set appropriate user permissions for your projects.
+You have two directories in DataCabinet:
+- /mnt/nfs/&lt;your email&gt; directory] – directory where you can configure access to your file and projects using Unix file permissions
+- /mnt/ebs/&lt;your email&gt; directory] – directory where all users have access to all projects and files
