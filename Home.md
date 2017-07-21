@@ -68,5 +68,5 @@ When you finish writing code in the created file or just want to check current p
 DataCabinet provides you with the space on the NFS share (2GB) and allows you to synchronize your Google Drive and Dropbox storages with it.
 
 You have two directories in DataCabinet:
--/mnt/nfs/&lt;your email&gt; directory] - your personal directory where you configure access rights to the projects and files using Unix file permissions.
--/mnt/ebs/&lt;your email&gt; directory] - general directory where all users have access to projects and files.
+* /mnt/nfs/&lt;your email&gt; directory] - your personal directory where you configure access rights to the projects and files using Unix file permissions.
+* /mnt/ebs/&lt;your email&gt; directory] - general directory where all users have access to projects and files.
