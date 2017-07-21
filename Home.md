@@ -23,6 +23,10 @@ To register in DataCabinet:
 1. Follow the link in the email to verify your email address.
 1. Log into DataCabinet using your credentials.
 
+## **Log in**
+When you log in DataCabinet and have an open session on other device, you can forcefully disconnect from that hard drive be selecting the Force Detach Hard Drive check box.
+
+
 ## **Create project**
 
 In DataCabinet, python projects are used to store all your code, python/conda-related binaries, and package dependencies.
