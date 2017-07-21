@@ -27,8 +27,9 @@ To register in DataCabinet:
 
 ## **Log in**
 When you log in DataCabinet and have an open session on other device, you can forcefully disconnect from that hard drive be selecting the Force Detach Hard Drive check box.  
+![](https://github.com/datacabinet/datacabinet-info/blob/9e5219d3eb374d4699d64889e173f7cb61ce6548/assets/base/log_in_disconnect_hard_drive_from_login_window.jpg)
 
-If you do not remember having an open session on other device, the application will remind you . When this button is green - no other hard drives are connected.
+If you do not remember having an open session on other device, this button will remind you: ![](https://github.com/datacabinet/datacabinet-info/blob/9e5219d3eb374d4699d64889e173f7cb61ce6548/assets/base/log_in_disconnect_hard_drive_needed_after_login.jpg) - click it to disconnect. When this button is green (![](https://github.com/datacabinet/datacabinet-info/blob/9e5219d3eb374d4699d64889e173f7cb61ce6548/assets/base/log_in_no_disconnect_hard_drive.jpg)) - no other hard drives are connected.
 
 
 ## **Create project**
